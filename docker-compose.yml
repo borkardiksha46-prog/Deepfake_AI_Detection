@@ -1,0 +1,31 @@
+services:
+  detector:
+    build: .
+    ports:
+      - "8002:8002"
+    environment:
+      MODEL_PATH: /app/models/genimage_resnet50_real/best.pth
+      DEVICE: cpu
+      MAX_UPLOAD_MB: "10"
+      HISTORY_DB_PATH: /app/data/verity_history.sqlite3
+    volumes:
+      - detector-data:/app/data
+    restart: unless-stopped
+
+  spring-gateway:
+    image: maven:3.9-eclipse-temurin-17
+    working_dir: /workspace
+    volumes:
+      - ./springboot_backend:/workspace
+    command: mvn spring-boot:run
+    environment:
+      DETECTOR_URL: http://detector:8002
+    ports:
+      - "8080:8080"
+    depends_on:
+      - detector
+    profiles:
+      - gateway
+
+volumes:
+  detector-data:

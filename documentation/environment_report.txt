@@ -1,0 +1,13 @@
+Python: 3.12.3
+torch: 2.15.0+cpu
+torchvision: 0.29.2+cpu
+numpy: 2.5.4
+pandas: 3.1.2
+PIL: 13.0.0
+cv2: 5.1.0
+sklearn: 1.10.0
+scipy: 1.18.1
+matplotlib: 3.11.2
+fastapi: 0.168.0
+uvicorn: 0.56.0
+GPU available: False (use Colab for GPU training)

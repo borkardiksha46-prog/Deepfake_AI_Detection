@@ -1,0 +1,145 @@
+path,generator,orig_split,class,valid,reason,width,height,format,size_bytes,sha256,conflict,duplicate
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0000.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18685,04b1ce4d5dc70b48518f252fec66358208335d9f9c0e0e83dbf00b3d709e1303,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0001.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18684,992e6688e324890cc789a6bca5767650f36cb9f1fb6728494853831ecaf1f2d6,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0002.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18590,882045ef79d54305b808630d5febbb56b146f241cb52a99b4a46b2858d14226d,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0003.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18632,2a9946d9264a1272e311e8524701b5db740545ba40976ca9ca6400c6adb12753,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0004.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18471,527c4aeef4e89a83678c61cb41d4af5839bb75b032563adc39f9c9a9df8007cd,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0005.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18547,ac4b7f499f53c3f89c1b70307cd33f2c6babd315356839e4888fbc692120dba8,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0006.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18568,b498032717e8383a87d11da02160e75a0610c2f3390013f758016322efcd7f69,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0007.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18556,bf135b2a50daccb9dca0fb59fb49db49c1a22ed2dc7e4c65f64baf009be70e73,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0008.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18602,0b2bca58a81afbf709b0b53913fdc87a08815f1e3b4150b2ac571de7a2d7a41d,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0009.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18568,731e2dc9ca2b0d7e6a4f41862fa9cadb4d93501e5aff26951f987a00e70c9cca,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0010.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18622,1f770497b0c5e9704770ec91f78eaaecde58b5c2be082efc2722e4b5568024d5,False,False
+Stable Diffusion V1.4/train/ai/Sta_train_ai_0011.png,Stable Diffusion V1.4,train,ai,True,Valid,96,96,PNG,18528,78f14e878347e67057ca4ad9f2dbc3261726c63a599fde616b733b6520dd6e9a,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0000.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17400,7a27c879bd1bff84c92e90f5e0a33ce61e6814cbc990946e84176d54dd56ab4d,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0001.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17683,d5bd603885191abb5928073b85ad7f643abaa1cd50dbe3119addfc376e18c74d,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0002.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17479,ba573f903fa325170bd62829cebaa4cbc6e7f0dea45dbf4f1b5383004eab1059,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0003.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17648,bb1bdb36bf98bcccd6e194a933ec016965f0757ccf0eed6ad7be914ffcbfe560,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0004.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17584,f64db363dae79d4f83efe7ba546e1113d9b5cae42b96a682b7109b6aa9dd9373,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0005.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17590,b82c845b648dd2c94c3297c928258b72d3764c26b6d2e8c09d892403389e87c7,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0006.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17676,b30fcba5d3e6429bd6f63199b5781c6671c50ffe4468dfe4a9baab0467fa9983,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0007.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17626,d4b91141f4b39d9fb17c3fcaaa1ce32a0b4dbf1a195b3f24de04db507af74edb,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0008.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17723,a6f7d04812b0da48e746e98bb581f044a501c50775b88171f20dc65ae38d7ad4,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0009.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17743,116181529f944d6d13c6249ee7f43947517aa805a043dab5a834fea9a3dc435d,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0010.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17431,f77e58b6ade7a23d35166ec87bef5905b135d141d8662381076596c17ddfcb8b,False,False
+Stable Diffusion V1.4/train/nature/Sta_train_nature_0011.png,Stable Diffusion V1.4,train,nature,True,Valid,96,96,PNG,17674,8ed0270e0f77a962325fd158e4ea72c439d9f71c81a1612bab4e60ebf3711bc8,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0000.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18580,6f59685e3d3988d9212d50083fcab16e7f4c1b6a334cda1bc310b0971f1ffa17,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0001.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18633,fc0958aac80fb9cec9a783dd7dbd05a278c421bad8fe68e2f7466c54573de646,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0002.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18571,21acecbd470ae8e8befe26b4c3d44ff2be74cd2591d008d13c0f2c75d6e0fdc4,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0003.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18519,38bd88f4fe20952550f686c084c125c881924b9b44eaf1f7dccf55172e3b52a8,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0004.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18598,a78fa008a1a151a6a5fabf4811ece9455968e6fad649d1d480a4db2464e35ae7,False,False
+Stable Diffusion V1.4/val/ai/Sta_val_ai_0005.png,Stable Diffusion V1.4,val,ai,True,Valid,96,96,PNG,18503,8e5746704a8d2c8ad7b7ebaf7985b5b3132bc95668b5d53d777a1ec054995776,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0000.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17679,7625248fdfa0330f993df111161916dcd2cb288559c310d0d3ecae7dd6e51cc3,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0001.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17662,5c3c0a79cf0b502ec8ac03560b83f03da510e68fd0b4ad9580db7d4fbef6fa3c,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0002.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17620,c2a602448aa0ce10c58f3b3e89d86093a0f2b96cfc345d7bfe08b63cb173ed0c,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0003.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17542,51c3f4eefb3f5ef47fce5e42ae07f0f5e53de867f740a792cfd9a640f3c6b03d,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0004.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17622,2ca30bcae10990eb82391e6cbc4283251dcbe9531dc10d413bb8f212eccfee41,False,False
+Stable Diffusion V1.4/val/nature/Sta_val_nature_0005.png,Stable Diffusion V1.4,val,nature,True,Valid,96,96,PNG,17654,1c8e83af734120130da24bfae87636478ad333cfa444b0ac5e7dba07b1a352fa,False,False
+ADM/train/ai/ADM_train_ai_0000.png,ADM,train,ai,True,Valid,96,96,PNG,21112,82f8ed3d37ea008014db5cdc43ba3ba84a67e28a6941a81eb4c93a6e25aa10d3,False,False
+ADM/train/ai/ADM_train_ai_0001.png,ADM,train,ai,True,Valid,96,96,PNG,21075,be5a9a7794f4ecf51f0fabc81b5633feeacb3584535d7184a61880cbfc0a1a51,False,False
+ADM/train/ai/ADM_train_ai_0002.png,ADM,train,ai,True,Valid,96,96,PNG,21109,39ce2c6d2c1f67172660c9d0e6945dcaeacbff0449226a86faa23688bab28731,False,False
+ADM/train/ai/ADM_train_ai_0003.png,ADM,train,ai,True,Valid,96,96,PNG,21054,8afe796b3c1f1a1d396d5e181b6334d6c3b6462200d5f13a1c780ca198696bb2,False,False
+ADM/train/ai/ADM_train_ai_0004.png,ADM,train,ai,True,Valid,96,96,PNG,21061,b026ff5ddec5fb8e02753d1bf7aebd31b69861ba5d30a3fbdac3dacb08e0f5dd,False,False
+ADM/train/ai/ADM_train_ai_0005.png,ADM,train,ai,True,Valid,96,96,PNG,21128,c8c02c6f6d605e15b13a5943b7d0c6c4921ae681a77aaccb69166e9425a8d13e,False,False
+ADM/train/ai/ADM_train_ai_0006.png,ADM,train,ai,True,Valid,96,96,PNG,21078,c3365ebd4dc5745afd4e4fcb892f0e701546387797148f4758c49f1f406c255d,False,False
+ADM/train/ai/ADM_train_ai_0007.png,ADM,train,ai,True,Valid,96,96,PNG,21137,55b4378c0b2810768ec3d80d625df666a5dc2e132bb8af2134b56f7d56ced2ce,False,False
+ADM/train/ai/ADM_train_ai_0008.png,ADM,train,ai,True,Valid,96,96,PNG,21087,83c2ab393da8682b1476841a970b0238a716a9923b3d5f1ed336cd2fb437f0a3,False,False
+ADM/train/ai/ADM_train_ai_0009.png,ADM,train,ai,True,Valid,96,96,PNG,21118,1fd5dbb2ea11e0c5babbba3bc0dd683b57cd1a00024f8e2b6ddbe7b2abaadbff,False,False
+ADM/train/ai/ADM_train_ai_0010.png,ADM,train,ai,True,Valid,96,96,PNG,21071,d67d542c551b3e9b366deeb65e4ea6fb03d40e2e55478569cdf99f09a1ac9f24,False,False
+ADM/train/ai/ADM_train_ai_0011.png,ADM,train,ai,True,Valid,96,96,PNG,21098,8a53fd4c18c78f0ce944a2cb4d31b7ec95f237e2f273a5b3155b3900f801162d,False,False
+ADM/train/nature/ADM_train_nature_0000.png,ADM,train,nature,True,Valid,96,96,PNG,17533,8103720cf01813793ca649ebb04907bfdb16c202e5abaf05179d41ee8df49103,False,False
+ADM/train/nature/ADM_train_nature_0001.png,ADM,train,nature,True,Valid,96,96,PNG,17683,dc36e906f2125da9dfa34a0419ef4b134ac4fa7534d93865b270532e4188cedd,False,False
+ADM/train/nature/ADM_train_nature_0002.png,ADM,train,nature,True,Valid,96,96,PNG,17561,b8f08d9c78f54eff196f87cfaa93ea8cbfc4d1b1173c2b85e0d2079a74c4941d,False,False
+ADM/train/nature/ADM_train_nature_0003.png,ADM,train,nature,True,Valid,96,96,PNG,17523,2964f176c472f8468aa1cd91caea0dbdb0f5dc95bb9f4a38972ae91e0f8e36a3,False,False
+ADM/train/nature/ADM_train_nature_0004.png,ADM,train,nature,True,Valid,96,96,PNG,17605,7d7f96109cccfc1ee2073d7197aefe4f4695b0cb0e12060ecb7f72e8eccbb3ac,False,False
+ADM/train/nature/ADM_train_nature_0005.png,ADM,train,nature,True,Valid,96,96,PNG,17624,2a223f33caa532c05527f378875ad36981151f1bb887f21598ca19942b51fbe4,False,False
+ADM/train/nature/ADM_train_nature_0006.png,ADM,train,nature,True,Valid,96,96,PNG,17524,a9557b5ff4864cf06791af20fd5593676e021af4e3fed94cc74e96cc6c768f91,False,False
+ADM/train/nature/ADM_train_nature_0007.png,ADM,train,nature,True,Valid,96,96,PNG,17675,482a634ef6420d06d6701168d7ccaa1812cd8cfb855ee5bead877fbbf23b8b93,False,False
+ADM/train/nature/ADM_train_nature_0008.png,ADM,train,nature,True,Valid,96,96,PNG,17518,98810222a5dd45422bcd0923f105dbc62ff89c7c8492d04ea345d4630a4350f8,False,False
+ADM/train/nature/ADM_train_nature_0009.png,ADM,train,nature,True,Valid,96,96,PNG,17640,e70e09f1de420ecb40b83f7df03b0f1738083ad0ed891a1797def74a7b86f14d,False,False
+ADM/train/nature/ADM_train_nature_0010.png,ADM,train,nature,True,Valid,96,96,PNG,17636,ef9ac5b1911067aa4debd0044ca7dfed5995fb0139ae86bb1704b65feb86332a,False,False
+ADM/train/nature/ADM_train_nature_0011.png,ADM,train,nature,True,Valid,96,96,PNG,17699,accca175ce28064de3bbc2dc14e4e4e070c50fe659a9c8ba0e4b521145f14062,False,False
+ADM/val/ai/ADM_val_ai_0000.png,ADM,val,ai,True,Valid,96,96,PNG,21159,dcab1b7b4a58b9a1c2c69fb10738763f3eb61d01350cb8f17082053618f8434a,False,False
+ADM/val/ai/ADM_val_ai_0001.png,ADM,val,ai,True,Valid,96,96,PNG,21052,6b0be03d162ab90eb79d8575c7202d27c09714f90b1c8a159dc4072eb6ae3daf,False,False
+ADM/val/ai/ADM_val_ai_0002.png,ADM,val,ai,True,Valid,96,96,PNG,21099,87ecef7c32a31eb92103fe0a75422f06c8306f339eec79ec9fdab754e817a5bf,False,False
+ADM/val/ai/ADM_val_ai_0003.png,ADM,val,ai,True,Valid,96,96,PNG,21126,38f2761dee73584fb3bb26445285f3e635aaba4c68185cb11c11d03eab3cb28b,False,False
+ADM/val/ai/ADM_val_ai_0004.png,ADM,val,ai,True,Valid,96,96,PNG,21124,c0d75c8f7c36c95351b18a4c546f0773f799df5ad591c579c0586b1df8e41342,False,False
+ADM/val/ai/ADM_val_ai_0005.png,ADM,val,ai,True,Valid,96,96,PNG,21101,606a20b5f25dcb68add4d80a5678cf2928db9f74e0cbb18e80d325f83c5762af,False,False
+ADM/val/nature/ADM_val_nature_0000.png,ADM,val,nature,True,Valid,96,96,PNG,17662,11437d953c890ac860b5ce0a74bde91bc4be4ad18177065e11f5d3054c3455f9,False,False
+ADM/val/nature/ADM_val_nature_0001.png,ADM,val,nature,True,Valid,96,96,PNG,17665,0b66dd646651b14745ec24e79418d9448d4d454db421dfa1236eb32b95780cc7,False,False
+ADM/val/nature/ADM_val_nature_0002.png,ADM,val,nature,True,Valid,96,96,PNG,17583,9344ffa8b056833e7f2221a1265d06e57e345368a6d9709b9b2289e5a92cb676,False,False
+ADM/val/nature/ADM_val_nature_0003.png,ADM,val,nature,True,Valid,96,96,PNG,17504,03cdef3112f5609a2c061517deacc53e35a762d1aaf5cc08a5212056fd5a179d,False,False
+ADM/val/nature/ADM_val_nature_0004.png,ADM,val,nature,True,Valid,96,96,PNG,17668,b679dce1d59e50672e21ae1d8932df28861ad2b99ae0fdb6f2592663957b8527,False,False
+ADM/val/nature/ADM_val_nature_0005.png,ADM,val,nature,True,Valid,96,96,PNG,17549,f5652ff6eaab40a069c67d0d8ee8a496bfb518d98642324415d6be5845157462,False,False
+BigGAN/train/ai/Big_train_ai_0000.png,BigGAN,train,ai,True,Valid,96,96,PNG,19392,bb95b02edd3dcfc42951ea8fa0e2da8f6b94059ee3d06dc326c61127be2ee403,False,False
+BigGAN/train/ai/Big_train_ai_0001.png,BigGAN,train,ai,True,Valid,96,96,PNG,19334,79cefdf13ccda5ab6138c06313305cc917e891aabe81991330b8e1d5a4fdaf33,False,False
+BigGAN/train/ai/Big_train_ai_0002.png,BigGAN,train,ai,True,Valid,96,96,PNG,19300,81184c6924e861ffd299867576c7b1e192910bb835f5f464f681513cc50d349b,False,False
+BigGAN/train/ai/Big_train_ai_0003.png,BigGAN,train,ai,True,Valid,96,96,PNG,19439,7b0f9f8bad014344faa01c9bb3f3171c36b3bb95f56ed3d879be38427ed49439,False,False
+BigGAN/train/ai/Big_train_ai_0004.png,BigGAN,train,ai,True,Valid,96,96,PNG,19324,94ff181b4103ed55f596ea32fd078b345d53679e00db37b98f39ea1dc3e17803,False,False
+BigGAN/train/ai/Big_train_ai_0005.png,BigGAN,train,ai,True,Valid,96,96,PNG,19447,651a7d3687f866085c44ea8d46c0eccb9d758a500ea53071db241bebe5da2dcc,False,False
+BigGAN/train/ai/Big_train_ai_0006.png,BigGAN,train,ai,True,Valid,96,96,PNG,19423,116d8a2e55d7202aa44fa562f35886f98f6a85af7d757c82df2db8e4bfda2a5a,False,False
+BigGAN/train/ai/Big_train_ai_0007.png,BigGAN,train,ai,True,Valid,96,96,PNG,19375,6213c7b4c62e767c640c4ffef90656c0230eb116763437a2ae5fddc9e9fcd19d,False,False
+BigGAN/train/ai/Big_train_ai_0008.png,BigGAN,train,ai,True,Valid,96,96,PNG,19386,f11e8e8f58335127915b19bd449af5bc6c418891439e58849207ebc54eace7ab,False,False
+BigGAN/train/ai/Big_train_ai_0009.png,BigGAN,train,ai,True,Valid,96,96,PNG,19322,fc4e0dbb33b77ac986157eabd24da3a4d0dfc55f35f554d3f8a579ef033110cf,False,False
+BigGAN/train/ai/Big_train_ai_0010.png,BigGAN,train,ai,True,Valid,96,96,PNG,19462,6812ab99148e73369b40170ad28d35b5726288d9ce327b75067f21283f9f4869,False,False
+BigGAN/train/ai/Big_train_ai_0011.png,BigGAN,train,ai,True,Valid,96,96,PNG,19401,960732780d1ec0cfa0f9e74d7072894b304c416437beec6dd43a54be6d4ee9c5,False,False
+BigGAN/train/nature/Big_train_nature_0000.png,BigGAN,train,nature,True,Valid,96,96,PNG,17592,da896ffcf1fd0a608fe1b6ad171563ef852b1d7412f3701006f7d72fe4bb6b7b,False,False
+BigGAN/train/nature/Big_train_nature_0001.png,BigGAN,train,nature,True,Valid,96,96,PNG,17648,e94be8857b675a7dc550b9f14e475318f7fbdb99b60ac513c409c5191669fc41,False,False
+BigGAN/train/nature/Big_train_nature_0002.png,BigGAN,train,nature,True,Valid,96,96,PNG,17647,62927b4ff4343be4e0242fda1644ed748bd929e0b794c8d940417f7067a81192,False,False
+BigGAN/train/nature/Big_train_nature_0003.png,BigGAN,train,nature,True,Valid,96,96,PNG,17602,c6c8c86bf8c9c8bb997c3684f0ace117256a097f0e4dcb22359587583aaa6ce6,False,False
+BigGAN/train/nature/Big_train_nature_0004.png,BigGAN,train,nature,True,Valid,96,96,PNG,17685,aaf4519cca4668c48da1a4980a26de5bbc96fa4f841cca4105e2bf20072227f5,False,False
+BigGAN/train/nature/Big_train_nature_0005.png,BigGAN,train,nature,True,Valid,96,96,PNG,17574,be6fa963fcc72a7f7c3c071e3b763037d0841a286b722618e019181d2021d20b,False,False
+BigGAN/train/nature/Big_train_nature_0006.png,BigGAN,train,nature,True,Valid,96,96,PNG,17499,e9524231973633191a20d1a26df91ed41e8f2de6cbfec9cf3b11e7fa0f42e6c1,False,False
+BigGAN/train/nature/Big_train_nature_0007.png,BigGAN,train,nature,True,Valid,96,96,PNG,17430,16d7faeb9a50b62758db635fcfc28b95c5c24af49cde5781b3b285e8b36d8aa2,False,False
+BigGAN/train/nature/Big_train_nature_0008.png,BigGAN,train,nature,True,Valid,96,96,PNG,17614,b333833e288c7d16fd83fbcc637f831ae9a8b1e9a0597c791d98ce9eabb5bfec,False,False
+BigGAN/train/nature/Big_train_nature_0009.png,BigGAN,train,nature,True,Valid,96,96,PNG,17628,7015510889cee3059b0d4ff0be0a68651b910deb7e65e95005127f99c2a6ac6f,False,False
+BigGAN/train/nature/Big_train_nature_0010.png,BigGAN,train,nature,True,Valid,96,96,PNG,17631,747f60c5da31201be39abb6341fa7b1d5c8f38b6c30dbd28477eea2e5717b107,False,False
+BigGAN/train/nature/Big_train_nature_0011.png,BigGAN,train,nature,True,Valid,96,96,PNG,17519,1a9bc66a64ffa53056b998439d4fa668c4bbc66a298231ffdfd169a0d3e5b063,False,False
+BigGAN/val/ai/Big_val_ai_0000.png,BigGAN,val,ai,True,Valid,96,96,PNG,19478,2099d61b6eadebc5bbfc687e51f35e56bdffee0bc6225fe8cf8f93856e47f017,False,False
+BigGAN/val/ai/Big_val_ai_0001.png,BigGAN,val,ai,True,Valid,96,96,PNG,19363,7ff19b82902a81b8f490c6635363ec811bf952c54a0596f7d06bdd4b08cf8a64,False,False
+BigGAN/val/ai/Big_val_ai_0002.png,BigGAN,val,ai,True,Valid,96,96,PNG,19417,cb9b116b27901edbb96ff9721ae387e4bda0c7cf71d5c51d893770491e97e007,False,False
+BigGAN/val/ai/Big_val_ai_0003.png,BigGAN,val,ai,True,Valid,96,96,PNG,19343,6cadc349db4bcab9d73434fad1dfe81a5c89a9b29c169465c053c86b9161c45e,False,False
+BigGAN/val/ai/Big_val_ai_0004.png,BigGAN,val,ai,True,Valid,96,96,PNG,19386,436544cd2529bcfb3e924186d7c4a5489357925cf80f74967fcd8d7a71fce566,False,False
+BigGAN/val/ai/Big_val_ai_0005.png,BigGAN,val,ai,True,Valid,96,96,PNG,19405,1e6b074a3e372befda40f1bfb683453dbcb750bd96a505deb32a96c79628fa27,False,False
+BigGAN/val/nature/Big_val_nature_0000.png,BigGAN,val,nature,True,Valid,96,96,PNG,17544,69b02a982492a228a1baf3365ed8d261310df8503ec7153a79c3e796cd88db9b,False,False
+BigGAN/val/nature/Big_val_nature_0001.png,BigGAN,val,nature,True,Valid,96,96,PNG,17734,9ad0abd524040560a17ba868c18371ea8b0c26270f92afb55afdf59911b294d0,False,False
+BigGAN/val/nature/Big_val_nature_0002.png,BigGAN,val,nature,True,Valid,96,96,PNG,17607,511feb4a6d56ea39e75343157f3cdbdff20b49206b152f5883b15b33771e23da,False,False
+BigGAN/val/nature/Big_val_nature_0003.png,BigGAN,val,nature,True,Valid,96,96,PNG,17761,c16a5c53c1d930183a54818be8d52d11f0e6c3d66ad6bc35c8438f2bd3338545,False,False
+BigGAN/val/nature/Big_val_nature_0004.png,BigGAN,val,nature,True,Valid,96,96,PNG,17577,f0d359781a7ba3bed3a9aa1bd7de7ec41c7a1a144b3c3fda05d7f382fb66a3f4,False,False
+BigGAN/val/nature/Big_val_nature_0005.png,BigGAN,val,nature,True,Valid,96,96,PNG,17607,c20551618903fa56128f0935d5326800f99b4b996384c9a7565b1b9bfb68f3cb,False,False
+Midjourney/train/ai/Mid_train_ai_0000.png,Midjourney,train,ai,True,Valid,96,96,PNG,20074,f1d3e62f1d1b9c0f6f9ac7b1b0d1999473160ac51f637225e1a65df5b2a17fdc,False,False
+Midjourney/train/ai/Mid_train_ai_0001.png,Midjourney,train,ai,True,Valid,96,96,PNG,20146,47f92d6be0c4405c9c74a01a9e3d17444ad48efcfa6bb7da20108429afa035be,False,False
+Midjourney/train/ai/Mid_train_ai_0002.png,Midjourney,train,ai,True,Valid,96,96,PNG,20051,d030632e89fa164e480da3e983bd1af149930ad64bbd33573a68a86df26e8599,False,False
+Midjourney/train/ai/Mid_train_ai_0003.png,Midjourney,train,ai,True,Valid,96,96,PNG,20180,ead0b7e9f4c83f2a3b1369f780b83f50b5aef173a021aea1d04f51dba8842822,False,False
+Midjourney/train/ai/Mid_train_ai_0004.png,Midjourney,train,ai,True,Valid,96,96,PNG,20014,a88d71bd017ae8874cabdca8a1078095259d8e4876d775fd56c0ff494e83aa91,False,False
+Midjourney/train/ai/Mid_train_ai_0005.png,Midjourney,train,ai,True,Valid,96,96,PNG,20144,57594743abc062b6224f077226683b74c6490fd9945906578a32cef1b17e9f7a,False,False
+Midjourney/train/ai/Mid_train_ai_0006.png,Midjourney,train,ai,True,Valid,96,96,PNG,20067,e8ebd13dc67aeb95ffee1ffefa0b4633e9e46623fc9c7435b94aa47cb7c0f417,False,False
+Midjourney/train/ai/Mid_train_ai_0007.png,Midjourney,train,ai,True,Valid,96,96,PNG,20018,e8bba4d75b7d88d01dfb604bef1bec24305e26d5f553d998db30a00652a0301d,False,False
+Midjourney/train/ai/Mid_train_ai_0008.png,Midjourney,train,ai,True,Valid,96,96,PNG,20055,d5363f03471226e342d9f33c55cd7dfd5e82726fd3d09d148f265b47f56f3ba4,False,False
+Midjourney/train/ai/Mid_train_ai_0009.png,Midjourney,train,ai,True,Valid,96,96,PNG,20116,3bf2ed3e4f386a17da757ff56be3920ab3ba65767c8847d7a49357c084b9dcf2,False,False
+Midjourney/train/ai/Mid_train_ai_0010.png,Midjourney,train,ai,True,Valid,96,96,PNG,20164,32550b195aeba37a394f07242f46ee59690f9ec2ee6f54429a7f58fc78fe3566,False,False
+Midjourney/train/ai/Mid_train_ai_0011.png,Midjourney,train,ai,True,Valid,96,96,PNG,20044,f17de7d7518c1b2684bd4fa547a9db167b7f7a9a4f31bf473ef1e6500f08ad47,False,False
+Midjourney/train/nature/Mid_train_nature_0000.png,Midjourney,train,nature,True,Valid,96,96,PNG,17633,4faebd6fa50915156c949b9568336fecc547c73bf1f6b43c08dcda128f9c395d,False,False
+Midjourney/train/nature/Mid_train_nature_0001.png,Midjourney,train,nature,True,Valid,96,96,PNG,17763,636956c07cc374c4e891750050928adfd026250b7bfbcb72de081ec96dd41559,False,False
+Midjourney/train/nature/Mid_train_nature_0002.png,Midjourney,train,nature,True,Valid,96,96,PNG,17601,2415e0efc46744cdfd0949fd1650ce75912ed58ba762a77f23197fa78bad389f,False,False
+Midjourney/train/nature/Mid_train_nature_0003.png,Midjourney,train,nature,True,Valid,96,96,PNG,17826,ad9f69edde8e1697b0f1f9b68091008fc4091b889928ff66e2783447452da0d5,False,False
+Midjourney/train/nature/Mid_train_nature_0004.png,Midjourney,train,nature,True,Valid,96,96,PNG,17614,fbf9e15d81e9bc329fc7e368320324e37640013b4bf1ff768ce0d99d105c1329,False,False
+Midjourney/train/nature/Mid_train_nature_0005.png,Midjourney,train,nature,True,Valid,96,96,PNG,17454,a652ae496b04d0a63fa91a8b4762b6784359c07b09df3b1b103c2abc0b13f5c3,False,False
+Midjourney/train/nature/Mid_train_nature_0006.png,Midjourney,train,nature,True,Valid,96,96,PNG,17638,d861d541d35e26fb7b1ea65220162712e9a0e807ab8237a4e354d4ca01413a17,False,False
+Midjourney/train/nature/Mid_train_nature_0007.png,Midjourney,train,nature,True,Valid,96,96,PNG,17567,84fc3991869d5749be08b61e414bd0ef93467d1d4a7803038588b38bb4953f9d,False,False
+Midjourney/train/nature/Mid_train_nature_0008.png,Midjourney,train,nature,True,Valid,96,96,PNG,17579,e715e05ded43e123e41f1512d983dd4e80bf67966508070010188cb42625d3ee,False,False
+Midjourney/train/nature/Mid_train_nature_0009.png,Midjourney,train,nature,True,Valid,96,96,PNG,17551,17ad0a0e4b1c705758489a6194206daa3e955c32691c30b010d047ec6dab7b27,False,False
+Midjourney/train/nature/Mid_train_nature_0010.png,Midjourney,train,nature,True,Valid,96,96,PNG,17518,bad52b0fccd058f8c1975d6069691b365dac69815e52b77d823ada2e0af5ff46,False,False
+Midjourney/train/nature/Mid_train_nature_0011.png,Midjourney,train,nature,True,Valid,96,96,PNG,17582,346cf8290642fcd615db1a6abe1fa3197e31dd76d78e46aa05614f3b08b6f244,False,False
+Midjourney/val/ai/Mid_val_ai_0000.png,Midjourney,val,ai,True,Valid,96,96,PNG,20073,caef2b7300ff951e670bf22ee1c78334b29fa30a233c06c9c4d7aeef60075aa4,False,False
+Midjourney/val/ai/Mid_val_ai_0001.png,Midjourney,val,ai,True,Valid,96,96,PNG,20100,b0c94a533e874e3b41c0bae00fb2ff40ee10dacf07bb8bf379acb01e21a631e5,False,False
+Midjourney/val/ai/Mid_val_ai_0002.png,Midjourney,val,ai,True,Valid,96,96,PNG,20096,87445e985b3485db14212e063618a346a510dbbb3e9f6b0072a0f1927acf36a9,False,False
+Midjourney/val/ai/Mid_val_ai_0003.png,Midjourney,val,ai,True,Valid,96,96,PNG,20117,44ea997da7919dbc0709c54dc575110030f96905916d378fd1fca6be6edc2707,False,False
+Midjourney/val/ai/Mid_val_ai_0004.png,Midjourney,val,ai,True,Valid,96,96,PNG,20169,88e755353a01d53948900da90b3a28c211b0fd34aec660fd526f709976a85dd5,False,False
+Midjourney/val/ai/Mid_val_ai_0005.png,Midjourney,val,ai,True,Valid,96,96,PNG,20123,111f8764b12cdf8f9cdb6fb45b8376658373f386b7817726247fa3e2946174d8,False,False
+Midjourney/val/nature/Mid_val_nature_0000.png,Midjourney,val,nature,True,Valid,96,96,PNG,17618,437c3b6c9d4e8e0ea52aa156d3d1001e1f70edfa73b326d918d68236d3cad10c,False,False
+Midjourney/val/nature/Mid_val_nature_0001.png,Midjourney,val,nature,True,Valid,96,96,PNG,17654,d13ce382cd6b2b3da16777d87046bec7a9e11c13fcc3a1346b68e1fad7ab24e2,False,False
+Midjourney/val/nature/Mid_val_nature_0002.png,Midjourney,val,nature,True,Valid,96,96,PNG,17678,e17c52b3ec86a6e2887728c124e62106340db9964ca13247855eece3c6a3f8ad,False,False
+Midjourney/val/nature/Mid_val_nature_0003.png,Midjourney,val,nature,True,Valid,96,96,PNG,17480,51412f1f51a5e06465b76ca959a7ac7f8cc4203ed2e506df758295548b7ce5ea,False,False
+Midjourney/val/nature/Mid_val_nature_0004.png,Midjourney,val,nature,True,Valid,96,96,PNG,17813,9bfd3bc050f90ff892d8cffceffa5a7a511e594b5b0728ae196f9b0003b95fb1,False,False
+Midjourney/val/nature/Mid_val_nature_0005.png,Midjourney,val,nature,True,Valid,96,96,PNG,17494,10d65e71d0879cb31e96f5f106df7da5bb1531439ede597a3af55659f717d074,False,False

@@ -1,0 +1,12 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+dataset/raw/
+data/
+logs/
+results/
+.git/
+.pytest_cache/
+__pycache__/
+*.pyc
+springboot_backend/target/

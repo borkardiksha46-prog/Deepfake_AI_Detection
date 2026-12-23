@@ -1,0 +1,17 @@
+# Install PyTorch first (see README). On Colab it is preinstalled - do NOT reinstall.
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+pillow
+scipy
+matplotlib
+scikit-learn
+tqdm
+opencv-python-headless
+fastapi>=0.110
+uvicorn[standard]
+python-multipart
+pydantic>=2
+httpx
+pytest

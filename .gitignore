@@ -1,0 +1,15 @@
+.venv/
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+.env
+__pycache__/
+*.pyc
+dataset/raw/*
+!dataset/raw/.gitkeep
+models/*
+!models/.gitkeep
+logs/*.log
+data/*.sqlite3
+data/*.sqlite3-shm
+data/*.sqlite3-wal

@@ -1,0 +1,2 @@
+model,split,n,accuracy,precision,recall,f1,roc_auc,tn,fp,fn,tp
+genimage_resnet50_real,test,2000,0.762,0.8032407407407407,0.694,0.7446351931330472,0.841506,830,170,306,694
